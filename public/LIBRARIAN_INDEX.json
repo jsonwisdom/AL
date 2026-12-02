@@ -1,15 +1,53 @@
 {
-  "generated_at": "2026-12-01T15:58:37Z",
+  "generated_at": "2026-12-02T21:37:16Z",
   "cards": [
+    {
+      "target_id": "MANKATO_001",
+      "document": "city_council_minutes",
+      "state": "VERIFIED",
+      "anchor": "commit:469fd25064abbd512ed48354ad6b36e36ef940d9",
+      "verdict": "VERIFIED",
+      "raw_sha256": "b7df7ac9c87125d44ac36015fbb998147d3acde389598ab0b785c926783b2a24",
+      "review_receipt_hash": null,
+      "captured_at": "2026-12-02T21:35:44Z",
+      "schema_version": "1.1.0",
+      "payload": {
+        "drift_analysis": {
+          "has_drift": false,
+          "schema_version": "1.1.0",
+          "validator_version": "1.1.0",
+          "diff_segments": []
+        }
+      }
+    },
+    {
+      "target_id": "MINNEAPOLIS_001",
+      "document": "city_council_minutes",
+      "state": "VERIFIED",
+      "anchor": "commit:469fd25064abbd512ed48354ad6b36e36ef940d9",
+      "verdict": "VERIFIED",
+      "raw_sha256": "82c631e7495bccfcc0e2d00b70cd88615e466a4e6e6d8458ac7a81ff0dd8ded3",
+      "review_receipt_hash": null,
+      "captured_at": "2026-12-02T21:35:48Z",
+      "schema_version": "1.1.0",
+      "payload": {
+        "drift_analysis": {
+          "has_drift": false,
+          "schema_version": "1.1.0",
+          "validator_version": "1.1.0",
+          "diff_segments": []
+        }
+      }
+    },
     {
       "target_id": "DULUTH_001",
       "document": "city_council_minutes",
       "state": "VERIFIED",
-      "anchor": "commit:38cd6917bf24949bf8dc6ddac3b1df25f70785cf",
+      "anchor": "commit:469fd25064abbd512ed48354ad6b36e36ef940d9",
       "verdict": "VERIFIED",
-      "raw_sha256": "e6a762f31bbdd5094a4d7af77c42f4446fe3ab1a836381c94b3a44ac5c82d3dd",
+      "raw_sha256": "3292218b968bcbb8182d55e4d985d6364d53afef5884460266d28f4afd05c5e0",
       "review_receipt_hash": null,
-      "captured_at": "2026-12-01T15:57:49Z",
+      "captured_at": "2026-12-02T21:36:28Z",
       "schema_version": "1.1.0",
       "payload": {
         "drift_analysis": {
@@ -24,11 +62,11 @@
       "target_id": "ST_CLOUD_001",
       "document": "city_council_minutes",
       "state": "VERIFIED",
-      "anchor": "commit:38cd6917bf24949bf8dc6ddac3b1df25f70785cf",
+      "anchor": "commit:469fd25064abbd512ed48354ad6b36e36ef940d9",
       "verdict": "VERIFIED",
-      "raw_sha256": "05302d9b9a9afcb5990b656c5a506a2fcfc17a0aace6a3765c30300986ed6828",
+      "raw_sha256": "1d0edd1348e30507279b9b2feffd7b22cf9c837750c88c3231e9e2ebc56d8eab",
       "review_receipt_hash": null,
-      "captured_at": "2026-12-01T15:57:15Z",
+      "captured_at": "2026-12-02T21:35:47Z",
       "schema_version": "1.1.0",
       "payload": {
         "drift_analysis": {
@@ -56,49 +94,11 @@
       "target_id": "ROCHESTER_001",
       "document": "city_council_minutes",
       "state": "VERIFIED",
-      "anchor": "commit:38cd6917bf24949bf8dc6ddac3b1df25f70785cf",
+      "anchor": "commit:469fd25064abbd512ed48354ad6b36e36ef940d9",
       "verdict": "VERIFIED",
-      "raw_sha256": "cde2e9d051e705bc76e2dcbe945b9318903844138f77e391a1d75cd5905e13cf",
+      "raw_sha256": "d3a64087cf29b8b85e1c06883889a99a732a1ff5e070518ec92fb31ce8d9502d",
       "review_receipt_hash": null,
-      "captured_at": "2026-12-01T15:57:52Z",
-      "schema_version": "1.1.0",
-      "payload": {
-        "drift_analysis": {
-          "has_drift": false,
-          "schema_version": "1.1.0",
-          "validator_version": "1.1.0",
-          "diff_segments": []
-        }
-      }
-    },
-    {
-      "target_id": "MANKATO_001",
-      "document": "city_council_minutes",
-      "state": "VERIFIED",
-      "anchor": "commit:38cd6917bf24949bf8dc6ddac3b1df25f70785cf",
-      "verdict": "VERIFIED",
-      "raw_sha256": "249d8d983b04bdab4095feadbe036494899942c0f7b63173309039efa1cf80cf",
-      "review_receipt_hash": null,
-      "captured_at": "2026-12-01T15:57:20Z",
-      "schema_version": "1.1.0",
-      "payload": {
-        "drift_analysis": {
-          "has_drift": false,
-          "schema_version": "1.1.0",
-          "validator_version": "1.1.0",
-          "diff_segments": []
-        }
-      }
-    },
-    {
-      "target_id": "MINNEAPOLIS_001",
-      "document": "city_council_minutes",
-      "state": "VERIFIED",
-      "anchor": "commit:38cd6917bf24949bf8dc6ddac3b1df25f70785cf",
-      "verdict": "VERIFIED",
-      "raw_sha256": "b233b85ca5ba8c44a53c12f8e7450c97b4cdbefe38428818d95d03159c1db61f",
-      "review_receipt_hash": null,
-      "captured_at": "2026-12-01T15:57:20Z",
+      "captured_at": "2026-12-02T21:36:30Z",
       "schema_version": "1.1.0",
       "payload": {
         "drift_analysis": {
