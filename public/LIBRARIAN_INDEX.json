@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T01:06:54Z",
+  "generated_at": "2026-12-05T07:36:31Z",
   "cards": [
     {
-      "target_id": "ROCHESTER_001",
+      "target_id": "MANKATO_001",
       "document": "city_council_minutes",
       "state": "VERIFIED",
-      "anchor": "commit:10b30ad960500d4ffb31f2702156eafb1ac1d7b0",
+      "anchor": "commit:ddde3c762d5d255504b8f0bdccde0efb8d6199b9",
       "verdict": "VERIFIED",
-      "raw_sha256": "367c9779cae8e6ed78b64f7a6815cda7b200a92ad63c80276e574b7f634e4b97",
+      "raw_sha256": "908286d8a0936b22fe6a83b43dd432200401e36087149930a06597e32e0abc7e",
       "review_receipt_hash": null,
-      "captured_at": "2026-12-04T01:02:01Z",
+      "captured_at": "2026-12-05T07:35:15Z",
       "schema_version": "1.1.0",
       "payload": {
         "drift_analysis": {
@@ -21,14 +21,33 @@
       }
     },
     {
-      "target_id": "MANKATO_001",
+      "target_id": "MINNEAPOLIS_001",
       "document": "city_council_minutes",
       "state": "VERIFIED",
-      "anchor": "commit:10b30ad960500d4ffb31f2702156eafb1ac1d7b0",
+      "anchor": "commit:ddde3c762d5d255504b8f0bdccde0efb8d6199b9",
       "verdict": "VERIFIED",
-      "raw_sha256": "4a1cb71a63b6dca6f286c1174ff7ca5ee3af4c73bb18e574b8ad13041716c3e5",
+      "raw_sha256": "10c0797e9ed7dd2dbd4f79eef6b5fbfa148e07c93078415c5cc2df1eaa8b9edd",
       "review_receipt_hash": null,
-      "captured_at": "2026-12-04T00:59:38Z",
+      "captured_at": "2026-12-05T07:35:09Z",
+      "schema_version": "1.1.0",
+      "payload": {
+        "drift_analysis": {
+          "has_drift": false,
+          "schema_version": "1.1.0",
+          "validator_version": "1.1.0",
+          "diff_segments": []
+        }
+      }
+    },
+    {
+      "target_id": "DULUTH_001",
+      "document": "city_council_minutes",
+      "state": "VERIFIED",
+      "anchor": "commit:ddde3c762d5d255504b8f0bdccde0efb8d6199b9",
+      "verdict": "VERIFIED",
+      "raw_sha256": "6193208d00a96a6d6f4da892cd83388851e728398a1e363a6e91f1266e28e1ec",
+      "review_receipt_hash": null,
+      "captured_at": "2026-12-05T07:35:51Z",
       "schema_version": "1.1.0",
       "payload": {
         "drift_analysis": {
@@ -43,11 +62,11 @@
       "target_id": "ST_CLOUD_001",
       "document": "city_council_minutes",
       "state": "VERIFIED",
-      "anchor": "commit:10b30ad960500d4ffb31f2702156eafb1ac1d7b0",
+      "anchor": "commit:ddde3c762d5d255504b8f0bdccde0efb8d6199b9",
       "verdict": "VERIFIED",
-      "raw_sha256": "32462dcd58239fcca08eb598dfe7523e25a4615f5f58895bbf8682f26428c44e",
+      "raw_sha256": "a125fb7ec92f2b47b1857ba170eb962bf317264c8265944faba373111488ce07",
       "review_receipt_hash": null,
-      "captured_at": "2026-12-04T00:59:37Z",
+      "captured_at": "2026-12-05T07:35:16Z",
       "schema_version": "1.1.0",
       "payload": {
         "drift_analysis": {
@@ -72,33 +91,14 @@
       }
     },
     {
-      "target_id": "DULUTH_001",
+      "target_id": "ROCHESTER_001",
       "document": "city_council_minutes",
       "state": "VERIFIED",
-      "anchor": "commit:10b30ad960500d4ffb31f2702156eafb1ac1d7b0",
+      "anchor": "commit:ddde3c762d5d255504b8f0bdccde0efb8d6199b9",
       "verdict": "VERIFIED",
-      "raw_sha256": "694714a5ad4cc7696a08c7cc1d83a722f35860d207cb590fdc923732ec932f03",
+      "raw_sha256": "bd238a645290a75d622dc404e93437796b06d1854fe0fac04c380cb7ebe43f6c",
       "review_receipt_hash": null,
-      "captured_at": "2026-12-04T01:00:59Z",
-      "schema_version": "1.1.0",
-      "payload": {
-        "drift_analysis": {
-          "has_drift": false,
-          "schema_version": "1.1.0",
-          "validator_version": "1.1.0",
-          "diff_segments": []
-        }
-      }
-    },
-    {
-      "target_id": "MINNEAPOLIS_001",
-      "document": "city_council_minutes",
-      "state": "VERIFIED",
-      "anchor": "commit:10b30ad960500d4ffb31f2702156eafb1ac1d7b0",
-      "verdict": "VERIFIED",
-      "raw_sha256": "16ccee809e08e6a6b3bf8e387efc8482190115eeaa71c9a42ce85f5d565dfca8",
-      "review_receipt_hash": null,
-      "captured_at": "2026-12-04T00:59:38Z",
+      "captured_at": "2026-12-05T07:35:56Z",
       "schema_version": "1.1.0",
       "payload": {
         "drift_analysis": {
