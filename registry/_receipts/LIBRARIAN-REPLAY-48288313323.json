@@ -1,0 +1,133 @@
+{
+  "audit_summary": {
+    "drift_detected": false,
+    "node_count": 5,
+    "settlement_guard": "PASS"
+  },
+  "master_runtime": {
+    "commit_anchor": "d2dc2172b3fd813a65d541d3b9e645fc0ebfe05c",
+    "librarian_index": "artifact-hydrated-v1",
+    "run_id": "48288313323",
+    "status": "GREEN",
+    "workflow": "ZTVS Librarian Replay"
+  },
+  "nodes": [
+    {
+      "anchor": "commit:d2dc2172b3fd813a65d541d3b9e645fc0ebfe05c",
+      "captured_at": "2026-12-09T11:09:06Z",
+      "document": "city_council_minutes",
+      "evidence_card_sha256": "SHA256:2199bff6d4f398a246081aef3249623e1f54f26407ffa22e4a0e401e1c490ca1",
+      "payload": {
+        "drift_analysis": {
+          "diff_segments": [],
+          "has_drift": false,
+          "schema_version": "1.1.0",
+          "validator_version": "1.1.0"
+        }
+      },
+      "raw_sha256": "3f704ada3841cad34c8ff926faa0a62a4f16de9acc04f743b8436457b1aa0ce3",
+      "review_receipt_hash": null,
+      "schema_version": "1.1.0",
+      "state": "VERIFIED",
+      "target_id": "MANKATO_001",
+      "verdict": "VERIFIED"
+    },
+    {
+      "anchor": "commit:d2dc2172b3fd813a65d541d3b9e645fc0ebfe05c",
+      "captured_at": "2026-12-09T11:08:52Z",
+      "document": "city_council_minutes",
+      "evidence_card_sha256": "SHA256:b434b60c97e518fa761cbadf556a68e93d2c1f2fbe2eae7cbb75f9c82b9adc57",
+      "payload": {
+        "drift_analysis": {
+          "diff_segments": [],
+          "has_drift": false,
+          "schema_version": "1.1.0",
+          "validator_version": "1.1.0"
+        }
+      },
+      "raw_sha256": "7f6afdf499a50b1aeb426d3b6512ad565a3bcd8a4c4216c313e5589929f7736d",
+      "review_receipt_hash": null,
+      "schema_version": "1.1.0",
+      "state": "VERIFIED",
+      "target_id": "MINNEAPOLIS_001",
+      "verdict": "VERIFIED"
+    },
+    {
+      "anchor": "commit:d2dc2172b3fd813a65d541d3b9e645fc0ebfe05c",
+      "captured_at": "2026-12-09T11:09:31Z",
+      "document": "city_council_minutes",
+      "evidence_card_sha256": "SHA256:d2e1e82b8df25e25bc08b5fade002c03101334033b0b02bf9ff035e91d96bcc9",
+      "payload": {
+        "drift_analysis": {
+          "diff_segments": [],
+          "has_drift": false,
+          "schema_version": "1.1.0",
+          "validator_version": "1.1.0"
+        }
+      },
+      "raw_sha256": "db198c0a355eff74c544690dda1c1b20c30a76e505dadac448018104a98f5931",
+      "review_receipt_hash": null,
+      "schema_version": "1.1.0",
+      "state": "VERIFIED",
+      "target_id": "DULUTH_001",
+      "verdict": "VERIFIED"
+    },
+    {
+      "anchor": "commit:d2dc2172b3fd813a65d541d3b9e645fc0ebfe05c",
+      "captured_at": "2026-12-09T11:09:02Z",
+      "document": "city_council_minutes",
+      "evidence_card_sha256": "SHA256:e40bf921e809222065262c65e7b092af00311748f509f8b32fb6f2f86155f290",
+      "payload": {
+        "drift_analysis": {
+          "city": "ST_CLOUD",
+          "diff_segments": [],
+          "drift_metadata": {
+            "max_criticality_weight": 0,
+            "triggered_scope_count": 0
+          },
+          "has_drift": false,
+          "ignored_patterns": [
+            "\\bPage\\s+\\d+\\b",
+            "Minutes\\s+Approved",
+            "Approved\\s+Minutes",
+            "\\bAgenda\\s+Packet\\b"
+          ],
+          "impact_score": 0,
+          "schema_version": "1.1.0",
+          "triggered_scopes": [],
+          "validator_version": "1.1.0"
+        }
+      },
+      "raw_sha256": "dc643c2ca0a9e8587d5ed1102c9ea728171a3ceb0c4b03d2e16c9802183fb19f",
+      "review_receipt_hash": null,
+      "schema_version": "1.1.0",
+      "state": "VERIFIED",
+      "target_id": "ST_CLOUD_001",
+      "verdict": "VERIFIED"
+    },
+    {
+      "anchor": "commit:d2dc2172b3fd813a65d541d3b9e645fc0ebfe05c",
+      "captured_at": "2026-12-09T11:09:50Z",
+      "document": "city_council_minutes",
+      "evidence_card_sha256": "SHA256:3fb728afb71370b62cb5e0aa8ff6d9564c9a05e38cfa1b595676861f4ef89862",
+      "payload": {
+        "drift_analysis": {
+          "diff_segments": [],
+          "has_drift": false,
+          "schema_version": "1.1.0",
+          "validator_version": "1.1.0"
+        }
+      },
+      "raw_sha256": "ab5ac45289ca4a810be664dbd25161e38a30ef96f352947126abfc1bb1526eed",
+      "review_receipt_hash": null,
+      "schema_version": "1.1.0",
+      "state": "VERIFIED",
+      "target_id": "ROCHESTER_001",
+      "verdict": "VERIFIED"
+    }
+  ],
+  "receipt_id": "LIBRARIAN-REPLAY-48288313323",
+  "timestamp": "2026-12-09T11:10:31Z",
+  "version": "1.0.0",
+  "signature": "SHA256:5d0689f791fa4fa08beb8c67f253d11adfaa04464e13f97ee8981dea26a4d761"
+}
